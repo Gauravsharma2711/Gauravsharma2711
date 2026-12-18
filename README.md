@@ -19,18 +19,30 @@ The effect lingered. With the default prompt, the models’ final estimates were
 
 ## Selected projects
 
-<img align="left" width="68" src="./assets/factory.svg" alt="">
+<p>
+  <a href="https://github.com/Gauravsharma2711/GramSevak"><img align="left" width="60" src="./assets/gramsevak.svg" alt=""></a>
+  <strong><a href="https://github.com/Gauravsharma2711/GramSevak">GramSevak</a></strong> · Python, React<br>
+  Turns regional forecasts into village-level crop advice for agricultural officers to review.<br>
+  <a href="https://gramsevak-sih-26074.web.app/">Open the dashboard</a><br clear="left">
+</p>
 
-**[Factory Doctor](https://github.com/Gauravsharma2711/ml-challenge)** · Python<br>My model uses one second of vibration data to identify a healthy machine or one of four faults. It scored [0.967 macro-F1 on 4,000 held-out samples](https://github.com/Gauravsharma2711/ml-challenge/blob/main/phases/05_final_submission/FINAL_REPORT.md).
+<p>
+  <a href="https://github.com/Gauravsharma2711/smart-candidate-discovery"><img align="left" width="60" src="./assets/discovery.svg" alt=""></a>
+  <strong><a href="https://github.com/Gauravsharma2711/smart-candidate-discovery">Smart Candidate Discovery</a></strong> · Python, FAISS<br>
+  Ranks candidates against a job description and explains why each of the top 100 matched.<br>
+  <a href="https://github.com/Gauravsharma2711/smart-candidate-discovery/blob/main/rank.py">Explore the ranking code</a><br clear="left">
+</p>
 
-<img align="left" width="68" src="./assets/secondserve.svg" alt="">
+<p>
+  <a href="https://github.com/Gauravsharma2711/ml-challenge"><img align="left" width="60" src="./assets/factory.svg" alt=""></a>
+  <strong><a href="https://github.com/Gauravsharma2711/ml-challenge">Factory Doctor</a></strong> · Python, scikit-learn<br>
+  Classifies one second of machine vibration as normal or one of four fault types.<br>
+  <a href="https://github.com/Gauravsharma2711/ml-challenge/blob/main/phases/05_final_submission/FINAL_REPORT.md">0.967 macro-F1 on 4,000 held-out samples</a><br clear="left">
+</p>
 
-**[SecondServe](https://github.com/Gauravsharma2711/secondserve)** · Next.js, Supabase<br>Students and NGOs reserve surplus food on campus. Donors confirm each collection with a pickup code. [Try the demo](https://secondserve-kappa.vercel.app/)
-
-<img align="left" width="68" src="./assets/gramsevak.svg" alt="">
-
-**[GramSevak](https://github.com/Gauravsharma2711/GramSevak)** · Python, React<br>Downscales regional forecasts to the village level. Agricultural officers review crop advice before it reaches farmers. [Open the dashboard](https://gramsevak-sih-26074.web.app/)
-
-<img align="left" width="68" src="./assets/gharhold.svg" alt="">
-
-**[GharHold](https://github.com/Gauravsharma2711/GharHold)** · Flutter, SQLite<br>An offline-first app for Mumbai rentals. A database constraint prevents duplicate holds when a connection drops and the app retries.
+<p>
+  <a href="https://github.com/Gauravsharma2711/secondserve"><img align="left" width="60" src="./assets/secondserve.svg" alt=""></a>
+  <strong><a href="https://github.com/Gauravsharma2711/secondserve">SecondServe</a></strong> · Next.js, Supabase<br>
+  Students and NGOs reserve surplus meals on campus and confirm pickup with a code.<br>
+  <a href="https://secondserve-kappa.vercel.app/">Try the demo</a><br clear="left">
+</p>
